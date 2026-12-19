@@ -11,6 +11,14 @@
         @import url('https://fonts.googleapis.com/css2?family=Balsamiq+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap');
         *{
             background-color: rgb(255, 238, 0);
+            animation: ani 4s ease 0.5s infinite;
+        }
+        @keyframes ani {
+            0%{background-color: bisque;}
+            25%{background-color: aqua;}
+            50%{background-color: rgb(243, 178, 56);}
+            75%{background-color: rgb(248, 134, 93);}
+            100%{background-color: pink;}
         }
 
     .playwrite-au-sa-guides-regular {
@@ -118,7 +126,7 @@
         border: 5px dashed red;
         display: flex;
         gap: 20px;
-        position: fixed;
+        /* position: fixed; */
         top: 100px;
         left: 100px;
     }
@@ -183,8 +191,61 @@
             background-color:green;
             top: 120px;
             left: 120px;
-            z-index: 1;
-            
+            z-index: 1; 
+        }
+        .boxer{
+            height: 300px;
+            width: 300px;
+            background-color: blue;
+            margin: 150px auto;
+            transition: background-color 3s,height 2s,width 2s;
+        }
+        .boxer:hover{
+            background-color: red;
+            height: 500px;
+            width: 500px;
+        }
+        .boxer1{
+                height: 300px;
+            width: 300px;
+            background-color: blue;
+            margin: 100px auto;
+            transition: background-color,transform;
+            transition-duration: 4s;
+        }
+        .boxer1:hover{
+            background-color: orange;
+            border-radius: 50%;
+            transform: rotateX('90deg');
+        }
+        button{
+            padding: 15px 30px;
+            background-color: blue;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius:10px;
+            width: 150px;
+            transition: width 4s,text-transform 3s,background-color 5s;
+        }
+        button:hover{
+            background-color: aqua;
+            width: 300px;
+            text-transform: uppercase;
+        }
+        .boxer2{
+            height: 400px;
+            width: 400px;
+            margin: 50px auto;
+            background-image: url('https://images.pexels.com/photos/3729464/pexels-photo-3729464.jpeg?cs=srgb&dl=pexels-mikebirdy-3729464.jpg&fm=jpg');
+            object-fit: cover;
+            background-size: cover;
+            transition: background-image 4s,border 3s;
+            border: 5px solid green;
+        }
+        .boxer2:hover{
+            background-image: url('https://wallpaperaccess.com/full/1118136.jpg');
+        border: 5px dashed blue;
         }
     </style>
 </head>
@@ -337,5 +398,11 @@
                 <div class="box2">BOX 2</div>
                         <div class="box3">BOX 3</div>
     </div>
+    <div class="boxer"></div>
+    <div class="boxer1"></div>
+    <center>
+           <button>login</button>
+    </center>
+ <div class="boxer2"></div>
 </body>
 </html>
