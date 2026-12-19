@@ -4,6 +4,29 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Media</title>
+    <style>
+        .box1{
+            height: 300px;
+            width: 300px;
+            margin: 150px auto;
+            background-color: blue;
+            animation: my_anime 4s infinite;
+            /* animation: name duration timing-function delay iteration-count direction fill-mode; */ 
+        }
+        .box2{
+            height: 300px;
+            width: 300px;
+            margin: 150px auto;
+            background-color: blue;
+            animation: my_anime 4s infinite;
+            border-radius: 50%;
+            animation: my_anime 4s infinite;
+        }
+        @keyframes my_anime {
+           from{background-color: aqua;} 
+           to {background-color: brown}
+        }
+    </style>
 </head>
 <body>
     <center><audio src="KAROL_G_Judeline_Rusowsky_-_BbY_WOW_(mp3.pm).mp3" controls loop autoplay></audio>
@@ -144,5 +167,7 @@
         <td>UIUX dev</td>
     </tr>
    </table>
+   <div class="box1"></div>
+   <div class="box2"></div>
 </body>
 </html>
